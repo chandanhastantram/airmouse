@@ -1,6 +1,6 @@
 """
 Hand Gesture Mouse Control — Enhanced Edition
-================================================
+===============================================
 Control your computer mouse using hand gestures detected through a webcam.
 
 Uses:
